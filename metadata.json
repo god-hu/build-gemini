@@ -1,0 +1,5 @@
+{
+  "name": "build cli",
+  "description": "An gemini app",
+  "requestFramePermissions": []
+}
